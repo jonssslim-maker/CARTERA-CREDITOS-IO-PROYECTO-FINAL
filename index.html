@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sistema de Análisis de Cartera de Créditos</title>
+    <link rel="icon" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div class="bg"></div>
+    <div class="fx" aria-hidden="true">
+        <div class="cube" style="--s:60px;--x:94%;--y:16%"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cube" style="--s:40px;--x:50%;--y:90%;animation-delay:-6s">
+            <i></i><i></i><i></i><i></i><i></i><i></i></div><span class="coin"></span>
+    </div>
+    <nav class="pn" id="pn"><i class="ind" id="ind"></i>
+        <div id="nb"></div>
+    </nav>
+    <div class="ct">
+        <header class="top">
+            <div class="brand"><img src="img/logo.png" alt="Logo">
+                <div><b>Cadenas de Markov</b><small>Cartera de créditos</small></div>
+            </div>
+            <div class="seg" id="seg" data-m="def"><i class="thumb"></i><button onclick="setMod('def')">Por
+                    defecto</button><button onclick="setMod('csv')">Datos de CSV</button></div>
+            <span class="mchip" id="mchip"></span>
+        </header>
+        <div class="swp" id="swp"></div>
+        <main id="vista"></main>
+    </div>
+    <div class="mw" id="modal" hidden onclick="if(event.target===this)cerrar()">
+        <div class="mc">
+            <div class="mh">
+                <h3 id="mt"></h3><button class="x" onclick="cerrar()" aria-label="Cerrar">✕</button>
+            </div>
+            <p class="cap" id="mcap"></p>
+            <div class="ch" id="mb"></div>
+        </div>
+    </div>
+    <script src="js/core.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
